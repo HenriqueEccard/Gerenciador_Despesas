@@ -1,0 +1,12 @@
+[
+    {
+        "tipo": "receita",
+        "descricao": "Aluguel",
+        "valor": 1500.0
+    },
+    {
+        "tipo": "despesa",
+        "descricao": "telefone",
+        "valor": 35.0
+    }
+]
